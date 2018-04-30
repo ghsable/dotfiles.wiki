@@ -1,1 +1,1 @@
-[my dotfiles](https://github.com/ghsable/dotfiles)
+[dotfiles](https://github.com/ghsable/dotfiles)
